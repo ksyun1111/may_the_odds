@@ -11,7 +11,7 @@ library(emmeans)
 library(lme4)
 library(lmerTest) #linear mixed effect model (within subjects)
 
-data=read.csv("be_with_you.csv")
+data=read.csv("participant_data.csv")
 data$subject = paste0("Subject_", seq_len(nrow(data))) 
 
 #Age information
